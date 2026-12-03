@@ -13,8 +13,8 @@
  "enrichment": {
   "thumbnail": {
    "status": "deferred",
-   "reason": "forbidden",
-   "cost": 50
+   "reason": "thumbnail file not present in this run",
+   "cost": 0
   },
   "playlist": {
    "status": "done",
@@ -27,14 +27,13 @@
    "cost": 50
   },
   "captions": {
-   "status": "deferred",
-   "reason": "quota: quotaExceeded",
+   "status": "done",
+   "reason": "",
    "cost": 0
   }
  },
  "enrichment_deferred": [
-  "thumbnail",
-  "captions"
+  "thumbnail"
  ],
  "quota_estimate": {
   "upload_calls": 1,
