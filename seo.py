@@ -17,48 +17,48 @@ TAGS_TOTAL_MAX = 500
 
 
 # Canonical answer-today URLs for cross-linking (same verified pattern
-# https://wordsolverx.com/<slug> as the runner's GAMES table).
+# https://wordauditor.com/<slug> as the runner's GAMES table).
 # Used by callers that do not have the runner's GAMES table
 # (e.g. nerdle_solver); the runner builds its own list from GAMES.
 DEFAULT_CROSS_LINKS = [
     ("Betweenle Answer Today",
-     "https://wordsolverx.com/betweenle-answer-today"),
+     "https://wordauditor.com/betweenle-answer-today"),
     ("Colordle Answer Today",
-     "https://wordsolverx.com/colordle-answer-today"),
+     "https://wordauditor.com/colordle-answer-today"),
     ("Colorfle Answer Today",
-     "https://wordsolverx.com/colorfle-answer-today"),
+     "https://wordauditor.com/colorfle-answer-today"),
     ("Framed Answer Today",
-     "https://wordsolverx.com/framed-answer-today"),
+     "https://wordauditor.com/framed-answer-today"),
     ("Searchle Answer Today",
-     "https://wordsolverx.com/searchle-answer-today"),
+     "https://wordauditor.com/searchle-answer-today"),
     ("Semantle Answer Today",
-     "https://wordsolverx.com/semantle-answer-today"),
+     "https://wordauditor.com/semantle-answer-today"),
     ("Phrazle Answer Today",
-     "https://wordsolverx.com/phrazle-answer-today"),
+     "https://wordauditor.com/phrazle-answer-today"),
     ("Canuckle Answer Today",
-     "https://wordsolverx.com/canuckle-answer-today"),
+     "https://wordauditor.com/canuckle-answer-today"),
     ("Phoodle Answer Today",
-     "https://wordsolverx.com/phoodle-answer-today"),
+     "https://wordauditor.com/phoodle-answer-today"),
     ("Contexto Answer Today",
-     "https://wordsolverx.com/contexto-answer-today"),
+     "https://wordauditor.com/contexto-answer-today"),
     ("Worldle Answer Today",
-     "https://wordsolverx.com/worldle-answer-today"),
+     "https://wordauditor.com/worldle-answer-today"),
     ("Globle Answer Today",
-     "https://wordsolverx.com/globle-answer-today"),
+     "https://wordauditor.com/globle-answer-today"),
     ("Waffle Answer Today",
-     "https://wordsolverx.com/waffle-answer-today"),
+     "https://wordauditor.com/waffle-answer-today"),
     ("Worgle Answer Today",
-     "https://wordsolverx.com/worgle-answer-today"),
+     "https://wordauditor.com/worgle-answer-today"),
     ("Countryle Answer Today",
-     "https://wordsolverx.com/countryle-answer-today"),
+     "https://wordauditor.com/countryle-answer-today"),
     ("Batterup Answer Today",
-     "https://wordsolverx.com/batterup-answer-today"),
+     "https://wordauditor.com/batterup-answer-today"),
     ("Marveldle Answer Today",
-     "https://wordsolverx.com/marveldle-answer-today"),
+     "https://wordauditor.com/marveldle-answer-today"),
     ("Nerdle Answer Today",
-     "https://wordsolverx.com/nerdle-answer-today"),
+     "https://wordauditor.com/nerdle-answer-today"),
     ("Spotle Answer Today",
-     "https://wordsolverx.com/spotle-answer-today"),
+     "https://wordauditor.com/spotle-answer-today"),
 ]
 
 
@@ -392,7 +392,7 @@ def build_description(game, slug, date_long, date_short, answer=None,
         lines.append(f"\U0001f9e0 Try our FREE {g} Solver:")
         lines.append(f"\U0001f517 {solver_url}")
         lines.append("")
-    lines.append(f"\U0001f517 {g} answer today: https://wordsolverx.com/{slug}")
+    lines.append(f"\U0001f517 {g} answer today: https://wordauditor.com/{slug}")
     lines.append("")
     if cross_links:
         lines.append("More daily answers:")

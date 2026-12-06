@@ -1,4 +1,4 @@
-"""Iteration-33 tests: cleaned 20 s brand intro + wordsolverx watermark.
+"""Iteration-33 tests: cleaned 20 s brand intro + WordAuditor watermark.
 
 Intro contract (root cause: the raw intro's middle shows a stale
 Wordle answer - "Wordle Hints and Answer for Today #1934 - OCTOBER 5,
@@ -8,7 +8,7 @@ fragment, frame-audited 1 fps, dirty ~2-12 s):
     holds the dirty window [1.8, 12.5) on the clean logo frame and
     drops the audio track (unverified intro audio could speak MOCHA);
   * cleaned intro stays 20 s so chapters shift by a plain +20 s;
-  * watermark "wordsolverx.com" is a small bottom-right badge over
+  * watermark "wordauditor.com" is a small bottom-right badge over
     the whole final clip (gameplay + cards), never covering boards.
 """
 

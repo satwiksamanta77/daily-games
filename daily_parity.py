@@ -133,7 +133,7 @@ def _base(kicker, date_str):
         _chip(d, W - 70 - tw - 52, 56, date_str, f["s"], MUTED,
               (16, 24, 42, 200), border=CARD_BORDER + (255,))
     d.ellipse([W - 250, H - 62, W - 236, H - 48], fill=GREEN)
-    d.text((W - 224, H - 70), "wordsolverx daily", fill=(120, 134, 158),
+    d.text((W - 224, H - 70), "wordauditor daily", fill=(120, 134, 158),
            font=f["xs"])
     return img, d, f
 
@@ -530,7 +530,7 @@ def generate_reveal(out_path, game, date_str, answer, steps, pattern=None,
                 d.text((x, top + pad + word_h + 6), clue, fill=MUTED, font=cf)
         top += card_h + gap
     d.text((70, H - 92),
-           f"Full solve: wordsolverx.com/{game.lower()}-answer-today",
+           f"Full solve: wordauditor.com/{game.lower()}-answer-today",
            fill=GREEN, font=f["s"])
     img.convert("RGB").save(out_path, "PNG", optimize=True)
     return out_path
@@ -680,7 +680,7 @@ def generate_teaser(out_path, game, date_str, slug, hide_hints_chip=False):
     box = [70, 620, W - 70, 760]
     _card(img, d, box)
     d = ImageDraw.Draw(img)
-    d.text((110, 662), f"wordsolverx.com/{slug}", fill=GREEN, font=f["m"])
+    d.text((110, 662), f"wordauditor.com/{slug}", fill=GREEN, font=f["m"])
     x = 70
     _chips = ("Subscribe", "Daily solve") + (
         () if hide_hints_chip else ("Free hints",))

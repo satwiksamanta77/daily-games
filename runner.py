@@ -727,7 +727,7 @@ def thumb(out, game, date_str, answer_txt, puzzle_number=None, partial=None,
     d.rounded_rectangle([cx - 18, cy - 14, cx + cw + 18, cy + ch + 22],
                         radius=14, fill=accent)
     d.text((cx, cy - 2), cta_txt, fill=(15, 15, 15), font=f["badge"])
-    d.text((55, 24), "wordsolverx.com", fill=(168, 180, 200), font=f["badge"])
+    d.text((55, 24), "wordauditor.com", fill=(168, 180, 200), font=f["badge"])
     img.save(out, "PNG", optimize=True)
     return out
 
@@ -23268,14 +23268,14 @@ def _yesterday_answer(gid, date_key):
 
 def _cross_links(gid):
     """Cross-links to other games' answer-today pages (verified URL
-    pattern wordsolverx.com/<slug>). SEO caps the rendered list."""
+    pattern wordauditor.com/<slug>). SEO caps the rendered list."""
     out = []
     try:
         for _gid, _g in GAMES.items():
             if _gid == gid:
                 continue
             out.append((f"{_g.get('name', _gid)} Answer Today",
-                        f"https://wordsolverx.com/{_g.get('slug', '')}"))
+                        f"https://wordauditor.com/{_g.get('slug', '')}"))
     except Exception:
         pass
     return out
@@ -24492,7 +24492,7 @@ def _assemble_framed(gid, g, date_key, today, short, answers, per_mode,
             # Iter-40: bg song starts AFTER the intro (never overlaps the
             # intro's own voice).
             clip = _layer_bg_music_after_intro(clip, _intro_dur33, gid)
-            # Iter-33: wordsolverx watermark, bottom-right, whole
+            # Iter-33: WordAuditor watermark, bottom-right, whole
             # clip (gameplay + cards). Soft-fail: on error the clip
             # ships without it.
             try:
@@ -24630,7 +24630,7 @@ def _upload_framed(gid, g, today, short, answers, chapters, final,
                                puzzle_number=_pnum)
         _comment = SEO.build_pinned_comment(
             g["name"], list(chapters), solver_url=None,
-            answer_url=f"https://wordsolverx.com/{g['slug']}")
+            answer_url=f"https://wordauditor.com/{g['slug']}")
         _playlists = _playlist_titles(g["name"], date_key) if date_key else []
         try:
             (HERE / "videos" / gid / "seo.json").write_text(json.dumps(
@@ -24644,7 +24644,7 @@ def _upload_framed(gid, g, today, short, answers, chapters, final,
         _desc = (f"Framed Answer Today - {today}.\n\n"
                  f"All four Framed modes played and solved on page.\n\n"
                  + "\n".join(_mode_lines)
-                 + f"\n\nMore: https://wordsolverx.com/{g['slug']}\n\n"
+                 + f"\n\nMore: https://wordauditor.com/{g['slug']}\n\n"
                    "#Framed #FramedAnswerToday #DailyPuzzle #MoviePuzzle")
         _tags = DP.build_tags("Framed")
     tp = HERE / "videos" / gid / "thumb.png"
@@ -25532,7 +25532,7 @@ def run_one(gid):
             # Iter-40: bg song starts AFTER the intro (never overlaps the
             # intro's own voice).
             clip = _layer_bg_music_after_intro(clip, _intro_dur, gid)
-            # Iter-33: wordsolverx watermark, bottom-right, whole
+            # Iter-33: WordAuditor watermark, bottom-right, whole
             # clip (gameplay + cards). Soft-fail: on error the clip
             # ships without it.
             try:
@@ -25617,7 +25617,7 @@ def run_one(gid):
                                    no_hints=(gid == "colorfle"))
             _comment = SEO.build_pinned_comment(
                 g["name"], list(chapters), solver_url=None,
-                answer_url=f"https://wordsolverx.com/{g['slug']}")
+                answer_url=f"https://wordauditor.com/{g['slug']}")
             _playlists = _playlist_titles(g["name"], date_key)
             try:
                 (vdir / "seo.json").write_text(json.dumps(
@@ -25634,7 +25634,7 @@ def run_one(gid):
                      f"Watch the complete on-page solve: {nguess} real "
                      f"guesses, live feedback, then the final answer.\n\n"
                      f"Today's answer: {_answer_txt}\n\n"
-                     f"More: https://wordsolverx.com/{g['slug']}\n\n"
+                     f"More: https://wordauditor.com/{g['slug']}\n\n"
                      f"#{g['name'].replace(' ', '')} "
                      f"#{g['name'].replace(' ', '')}AnswerToday "
                      f"#DailyPuzzle #WordGame #PuzzleSolution")

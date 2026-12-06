@@ -1,7 +1,7 @@
 """Shared brand intro + watermark helpers (fix-loop iter 33).
 
 ITEM 1 - INTRO (restored, CLEANED): the 20 s brand intro
-``intro/wordsolverx-intro-20s.mp4`` was switched off in iter 11 because
+``intro/wordauditor-intro-20s.mp4`` was switched off in iter 11 because
 its middle shows a WRONG-GAME, STALE Wordle answer: the
 "Wordle Hints and Answer for Today #1934 - OCTOBER 5, 2026" page with
 the MOCHA tiles, the "MOCHA - BEST GUESS" solver card, and a Phoodle
@@ -12,7 +12,7 @@ of every video - the exact thing the no-stale-answer rule forbids.
 
 So assembly NEVER prepends the raw file. ``clean_intro()`` builds a
 cleaned copy with ffmpeg: the dirty window [DIRTY_START, DIRTY_END)
-is replaced by a static hold of the clean WORDSOLVERX logo frame
+is replaced by a static hold of the clean WordAuditor logo frame
 (HOLD_AT), the rest is the original, and the intro's own audio track
 is KEPT (iter-40 verified it clean of stale answers by transcription:
 only "Thank you for watching!", no MOCHA / Phoodle / October-5
@@ -22,7 +22,7 @@ _s_worldle_final_chapters). The per-game bg song is layered AFTER
 the intro by assembly, never over it.
 
 ITEM 2 - WATERMARK (new; no video watermark ever existed in repo
-history): ``make_watermark_png()`` renders a small "wordsolverx.com"
+history): ``make_watermark_png()`` renders a small "wordauditor.com"
 badge (white text, soft shadow, translucent dark pill) and
 ``apply_watermark()`` composites it bottom-right over the WHOLE
 final clip (gameplay frames AND cards), small + low-opacity so it
@@ -41,7 +41,7 @@ import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).parent
-INTRO_SRC = HERE / "intro" / "wordsolverx-intro-20s.mp4"
+INTRO_SRC = HERE / "intro" / "wordauditor-intro-20s.mp4"
 
 # Dirty window in the raw intro (frame-audited, 1 fps):
 #   t=1s generic Wordle-grid demo (clean), t=2s full demo grid (clean),
@@ -51,8 +51,8 @@ INTRO_SRC = HERE / "intro" / "wordsolverx-intro-20s.mp4"
 # [1.8, 12.5) covers every dirty frame with margin on both sides.
 DIRTY_START = 1.8
 DIRTY_END = 12.5
-HOLD_AT = 0.3  # clean WORDSOLVERX logo frame used for the hold
-WATERMARK_TEXT = "wordsolverx.com"
+HOLD_AT = 0.3  # clean WordAuditor logo frame used for the hold
+WATERMARK_TEXT = "wordauditor.com"
 
 
 def _ffmpeg_exe():
@@ -247,7 +247,7 @@ def prepend_clean_intro(clip, chapters, workdir, log=print):
 
 
 def apply_watermark(clip, workdir, log=print):
-    """Composite the wordsolverx badge bottom-right over the clip.
+    """Composite the WordAuditor badge bottom-right over the clip.
 
     Returns the composited clip; on any failure the input clip.
     """

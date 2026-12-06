@@ -301,14 +301,14 @@ class TestIntroRemovedAndTypingSpeed(unittest.TestCase):
         root = Path(__file__).parent.parent
         for fname in ("runner.py", "nerdle_solver.py"):
             src = (root / fname).read_text()
-            self.assertNotIn("wordsolverx-intro-20s.mp4", src,
+            self.assertNotIn("wordauditor-intro-20s.mp4", src,
                              f"raw intro referenced in {fname}")
             self.assertIn("prepend_clean_intro", src,
                           f"{fname} must prepend via the cleaner")
             self.assertIn("apply_watermark", src,
                           f"{fname} must apply the watermark")
         iw = (root / "intro_watermark.py").read_text()
-        self.assertIn("wordsolverx-intro-20s.mp4", iw,
+        self.assertIn("wordauditor-intro-20s.mp4", iw,
                       "cleaner must own the raw-intro reference")
 
     def test_betweenle_solver_wires_new_paths(self):

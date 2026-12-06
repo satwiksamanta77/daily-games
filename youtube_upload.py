@@ -167,8 +167,8 @@ def build_quordle_description(today, official_map=None, chapters=None,
         "Rescue and Weekly modes — every puzzle solved with hints!"
     )
     lines.append("")
-    lines.append("Quordle answer today: https://wordsolverx.com/quordle-answer-today")
-    lines.append("Quordle solver: https://wordsolverx.com/quordle-solver")
+    lines.append("Quordle answer today: https://wordauditor.com/quordle-answer-today")
+    lines.append("Quordle solver: https://wordauditor.com/quordle-solver")
     lines.append("")
 
     # Chapters (YouTube auto-links these when the first is 0:00)
@@ -251,7 +251,7 @@ def build_quordle_description(today, official_map=None, chapters=None,
     lines.append("🔔 Subscribe for a new Quordle answer every day — never lose your streak!")
     lines.append("")
     lines.append("🧠 Try our FREE Quordle Solver:")
-    lines.append("🔗 https://wordsolverx.com/quordle-solver")
+    lines.append("🔗 https://wordauditor.com/quordle-solver")
     lines.append("")
     lines.append("#Quordle #QuordleAnswerToday #QuordleAnswer #Wordle #DailyPuzzle "
                  "#BrainTeaser #WordGame #Shorts #PuzzleSolver #WordChallenge "
@@ -548,7 +548,7 @@ def upload_to_youtube(video_path: str, title: str = None, description: str = Non
             pass
         try:
             _classic = ((official_map or {}).get("Classic") or [])
-            _pin = "Today's Classic: " + (", ".join(_classic) if _classic else "watch to reveal") + " | Solver: https://wordsolverx.com/quordle-solver"
+            _pin = "Today's Classic: " + (", ".join(_classic) if _classic else "watch to reveal") + " | Solver: https://wordauditor.com/quordle-solver"
             youtube_pin_comment(youtube, video_id, _pin)
         except Exception:
             pass

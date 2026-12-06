@@ -123,10 +123,10 @@ class TestSEOBuilders(unittest.TestCase):
     def test_pinned_comment_has_chapters_no_full_answer(self):
         c = SEO.build_pinned_comment(
             "Betweenle", [(0, "Intro"), (65, "The Solve")],
-            solver_url="https://wordsolverx.com/betweenle-solver",
-            answer_url="https://wordsolverx.com/betweenle-answer-today")
+            solver_url="https://wordauditor.com/betweenle-solver",
+            answer_url="https://wordauditor.com/betweenle-answer-today")
         self.assertIn("1:05 The Solve", c)
-        self.assertIn("wordsolverx.com/betweenle-solver", c)
+        self.assertIn("wordauditor.com/betweenle-solver", c)
         # The comment builder has no answer parameter: it cannot leak
         # the answer.
         self.assertNotIn("ORANGE", c)
@@ -155,8 +155,8 @@ class TestSEOBuilders(unittest.TestCase):
     def test_default_cross_links_19_games(self):
         self.assertEqual(len(SEO.DEFAULT_CROSS_LINKS), 19)
         urls = [u for _, u in SEO.DEFAULT_CROSS_LINKS]
-        self.assertIn("https://wordsolverx.com/nerdle-answer-today", urls)
-        self.assertIn("https://wordsolverx.com/spotle-answer-today", urls)
+        self.assertIn("https://wordauditor.com/nerdle-answer-today", urls)
+        self.assertIn("https://wordauditor.com/spotle-answer-today", urls)
         self.assertEqual(len(set(urls)), 19)
 
 
@@ -219,7 +219,7 @@ class TestPublishGate(unittest.TestCase):
         self.assertEqual(len(links), 18)
         self.assertNotIn("betweenle-answer-today",
                          [u for _, u in links])
-        self.assertIn("https://wordsolverx.com/nerdle-answer-today",
+        self.assertIn("https://wordauditor.com/nerdle-answer-today",
                       [u for _, u in links])
 
     def test_playlist_titles(self):

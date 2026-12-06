@@ -5194,7 +5194,7 @@ async def main():
                             break
                         except Exception:
                             continue
-                # Iter-33: wordsolverx watermark, bottom-right, whole
+                # Iter-33: WordAuditor watermark, bottom-right, whole
                 # clip (gameplay + cards). Soft-fail: on error the
                 # clip ships without it.
                 try:
@@ -5261,7 +5261,7 @@ async def main():
                 "chapters": list(up_chapters),
                 "puzzle_number": _classic_no, "yesterday": None,
                 "tomorrow": None, "stats": None, "mode_lines": mode_lines,
-                "solver_url": "https://wordsolverx.com/nerdle-solver",
+                "solver_url": "https://wordauditor.com/nerdle-solver",
                 "cross_links": [p for p in _SEO.DEFAULT_CROSS_LINKS
                                 if "nerdle" not in p[1]],
             }
@@ -5275,8 +5275,8 @@ async def main():
                 puzzle_number=_classic_no)
             _ncomment = _SEO.build_pinned_comment(
                 "Nerdle", list(up_chapters),
-                solver_url="https://wordsolverx.com/nerdle-solver",
-                answer_url="https://wordsolverx.com/nerdle-answer-today")
+                solver_url="https://wordauditor.com/nerdle-solver",
+                answer_url="https://wordauditor.com/nerdle-answer-today")
             _nplaylists = [
                 (f"Nerdle Answers \u2014 {target.strftime('%B %Y')}",
                  f"Daily Nerdle solution videos for "
@@ -5303,7 +5303,7 @@ async def main():
                       + f"Watch every mode solved step by step with hints.\n\n"
                         f"CHAPTERS:\n{chap_str}\n\n"
                         f"Nerdle solver: "
-                        f"https://wordsolverx.com/nerdle-solver\n\n"
+                        f"https://wordauditor.com/nerdle-solver\n\n"
                         f"#Nerdle #NerdleAnswerToday #DailyPuzzle "
                         f"#MathPuzzle #WordGame")
             _ntags = ["nerdle answer today", "Nerdle", "Nerdle Answer",

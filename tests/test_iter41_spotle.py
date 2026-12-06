@@ -468,7 +468,7 @@ class TestSpotleRegistry(unittest.TestCase):
 
     def test_cross_links_include_spotle(self):
         urls = [u for _, u in SEO.DEFAULT_CROSS_LINKS]
-        self.assertIn("https://wordsolverx.com/spotle-answer-today", urls)
+        self.assertIn("https://wordauditor.com/spotle-answer-today", urls)
         self.assertEqual(len(SEO.DEFAULT_CROSS_LINKS), 19)
         self.assertEqual(len(set(urls)), 19)
 
