@@ -467,6 +467,47 @@ def framed(d=None, mode="classic"):
 # engine answered one game too high ('material', game 1710) while the site
 # served 'college' (game 1709), so every guess scored wrong and the game could
 # never be won. Re-check with:  python semantle_api.py 1709
+#
+# Fix-loop iter 52 (RESEARCH-2026-12-06-solvers §1): the vendored
+# SECRET_WORDS rotation below DIVERGED from the server's rotation
+# non-uniformly — it is a snapshot of an older game build. Backtest
+# over games 1765-1771 (2026-11-30..12-06): the list word equalled
+# the typed (losing) word on all 7 days, and the live payload's
+# secretWord matched the list ONLY at 1766 ('citizen', the one win);
+# the other days' payload secrets were hand/ocean/flower/pillow/
+# clock/car. The list is therefore a CROSS-CHECK ONLY. The primary
+# source is the game's own payload — the exact call the game client
+# makes (main.js getGame): GET server.semantle.com/semantle/game/
+# <n>/en -> {secretWord, similarityClosest, ...}. When the payload
+# is unavailable there is NO authoritative source: defer honestly
+# (SystemExit -> run_one's defer record) rather than typing the
+# unverified list word.
+def _semantle_live_secret(idx):
+    """The game's own secret for game `idx` from semantle.com's game
+    payload, or None when the payload cannot be fetched/parsed."""
+    import requests
+    try:
+        r = requests.get(
+            f"https://server.semantle.com/semantle/game/{idx}/en",
+            timeout=20, headers={"User-Agent": "WordSolverX Video"})
+    except Exception as e:
+        print(f"[semantle] live payload fetch failed for #{idx}: {e}")
+        return None
+    if not getattr(r, "ok", False):
+        print(f"[semantle] live payload HTTP "
+              f"{getattr(r, 'status_code', '?')} for #{idx}")
+        return None
+    try:
+        w = (r.json() or {}).get("secretWord")
+    except Exception as e:
+        print(f"[semantle] live payload unparseable for #{idx}: {e}")
+        return None
+    if isinstance(w, str) and w.strip():
+        return w.strip().lower()
+    print(f"[semantle] live payload has no secretWord for #{idx}")
+    return None
+
+
 def semantle(d=None):
     d = d or target_date()
     idx = _days(d, date(2022, 1, 30))
@@ -476,7 +517,19 @@ def semantle(d=None):
     words = [w for w in words if " " not in w or True]
     if idx < 0 or idx >= len(words):
         raise SystemExit(f"semantle: index {idx} out of range ({len(words)})")
-    return {"answer": words[idx], "puzzle": idx, "date": str(d)}
+    listed = words[idx]
+    live = _semantle_live_secret(idx)
+    if live is None:
+        raise SystemExit(
+            f"semantle: live game payload unavailable for #{idx}; "
+            f"deferring rather than typing the unverified vendored "
+            f"list word {listed!r}")
+    if live != listed:
+        print(f"[semantle] DIVERGENCE game #{idx}: live payload "
+              f"secret {live!r} != vendored list word {listed!r}; "
+              f"trusting the live payload (the game's own data)")
+    return {"answer": live, "puzzle": idx, "date": str(d),
+            "via": "live-payload", "list_word": listed}
 
 
 # Soltaired's own bundle (javascripts/dist/phrazle.js) picks the daily phrase
@@ -1112,16 +1165,23 @@ def worldle_all_modes(d=None):
     for c in mine:
         if c.get("capital"):
             co = c.get("coordinates") or {}
+            # Iter-52: carry the row's cities.json `index` — the
+            # pinpoint widget grades its dots 'right-<index>', so
+            # this is the disambiguator between the two right-*
+            # dots on dual-capital days (Amsterdam 476 / The
+            # Hague 478).
             capitals.append({"name": _city_name(c),
                              "lat": co.get("lat"), "lon": co.get("lon"),
-                             "population": c.get("population")})
+                             "population": c.get("population"),
+                             "index": c.get("index")})
     cap_row = next((c for c in mine if c.get("capital")), None)
     capital = None
     if cap_row:
         co = cap_row.get("coordinates") or {}
         capital = {"name": _city_name(cap_row),
                    "lat": co.get("lat"), "lon": co.get("lon"),
-                   "population": cap_row.get("population")}
+                   "population": cap_row.get("population"),
+                   "index": cap_row.get("index")}
     populous = sorted(
         [c for c in mine if c.get("population") is not None],
         key=lambda c: -(c.get("population") or 0))

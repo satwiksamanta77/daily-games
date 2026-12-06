@@ -5379,6 +5379,8 @@ def solve_semantle(page, ans, gid="semantle"):
     else:
         try:
             _idle_drift(page)
+            _before_ans = page.evaluate(
+                "() => document.body.innerText") or ""
             _type_into(page, "input", _ans_l, base_delay=150)
             page.keyboard.press("Enter")
         except Exception as e:
@@ -5386,6 +5388,26 @@ def solve_semantle(page, ans, gid="semantle"):
         _settle(page, base=2600)
         used.append(_ans_l)
         _PLAYED[gid] = list(used)
+        # Fix-loop iter 52 (RESEARCH-2026-12-06-solvers §1): verify
+        # the ANSWER guess like a probe — the same acceptance/score
+        # readback the probes get — so the record shows whether the
+        # typed answer registered and how it scored. (Pre-iter-52
+        # the answer was typed blind: a no-win could not distinguish
+        # "wrong word" from "guess never registered".) The strict
+        # win check below stays the sole win authority; this probe
+        # only adds evidence.
+        try:
+            _ans_accepted, answer_score = _semantic_guess_accepted(
+                page, _ans_l, _before_ans, gid=gid)
+        except Exception as _ae:
+            _ans_accepted, answer_score = None, None
+            _dbg(gid, f"answer score probe failed: "
+                      f"{str(_ae)[:80]}")
+        if answer_score is not None:
+            scores.append((_ans_l, answer_score))
+        _dbg(gid, f"answer {_ans_l!r} score probe: "
+                  f"accepted={_ans_accepted} "
+                  f"answer_score={answer_score!r}")
     _REJECTED[gid] = sorted(rejected)
     _dbg(gid, f"guess {len(used)} answer {_ans_l!r} played "
               f"(played={used} rejected={sorted(rejected)})")
@@ -11958,7 +11980,8 @@ def _worldle_capital_marker_dot_diff(marker_elements, dots):
             f"dots_without_marker={unmatched_dots}")
 
 
-def _worldle_capital_pick_pin_target(probe, fit_px, cap_name):
+def _worldle_capital_pick_pin_target(probe, fit_px, cap_name,
+                                     cap_index=None):
     """Pure: choose the pin-click target from a pinpoint probe
     (iter-17, ANALYSIS13 §5). Returns {x, y, method, detail} or
     None (caller keeps the bbox-fit point and logs it unverified).
@@ -12031,7 +12054,22 @@ def _worldle_capital_pick_pin_target(probe, fit_px, cap_name):
     picked a distractor whenever the projection error exceeded
     half the inter-dot gap (Canada: 24.5px error, wrong-2 only
     5.9px from the fit point). A wrong-* dot is NEVER returned
-    when a right-* dot exists."""
+    when a right-* dot exists.
+
+    Iter-52 (RESEARCH-2026-12-06-solvers §2, Defect A): dual-
+    capital days (LK/MY/NL) render TWO right-* dots — one per
+    capital. The iter-35 rule returned None for 2+ right dots
+    ("ambiguous"), so the caller clicked the raw fit point
+    between the dots, which never registers a store entry
+    (Dec-6 Netherlands: pin 0/2). The disambiguator the iter-35
+    note already named is now USED: `cap_index` is the current
+    capital's `index` field in the game's cities.json (rows
+    carry it explicitly — Amsterdam 476, The Hague 478, exactly
+    the dot-id suffixes), passed in by the caller from the day
+    data. With >=1 right-* dots: pick the one whose suffix ==
+    cap_index; if the index is unavailable or unmatched, fall
+    back to the right-* dot NEAREST the fit point. A wrong-*
+    dot is still NEVER returned while a right-* dot exists."""
     probe = probe if isinstance(probe, dict) else {}
     if not probe.get("found"):
         return None
@@ -12042,26 +12080,54 @@ def _worldle_capital_pick_pin_target(probe, fit_px, cap_name):
     want = _s_worldle_norm(cap_name or "")
     dots = [d for d in (probe.get("dots") or [])
             if isinstance(d, dict)]
-    # Iter-35 dot-id grading (see docstring): exactly one
-    # right-* dot -> it is the target. Zero right-* dots ->
-    # fall through to dot-name / nearest-dot (unlabelled
-    # widget). Two or more right-* dots -> ambiguous, no click.
+    # Iter-35 dot-id grading (see docstring): right-* dots are
+    # graded-correct targets. Zero right-* dots -> fall through
+    # to dot-name / nearest-dot (unlabelled widget).
+    # Iter-52: with >=1 right-* dots, select by the current
+    # capital's cities.json index (cap_index) — dual-capital
+    # boards carry one right-* dot PER capital, so "2+ rights"
+    # is not ambiguity, it is the two capitals. Fallback when
+    # the index is unavailable/unmatched: the right-* dot
+    # nearest the fit point. NEVER a wrong-* dot here.
     import re as _re_dotid
-    _rights = [d for d in dots
-               if _re_dotid.match(
-                   r"^right-(\d+)$", str(d.get("id") or "").strip())]
-    if len(_rights) == 1:
-        d = _rights[0]
+    import math as _m_dotid
+
+    def _right_suffix(d):
+        m = _re_dotid.match(r"^right-(\d+)$",
+                            str(d.get("id") or "").strip())
+        return int(m.group(1)) if m else None
+
+    _rights = [d for d in dots if _right_suffix(d) is not None]
+    if _rights:
+        d, _how = None, ""
+        if cap_index is not None:
+            try:
+                _want_idx = int(cap_index)
+            except (TypeError, ValueError):
+                _want_idx = None
+            if _want_idx is not None:
+                d = next((r for r in _rights
+                          if _right_suffix(r) == _want_idx), None)
+                if d is not None:
+                    _how = (f"suffix matches the capital's "
+                            f"cities.json index {_want_idx}")
+        if d is None:
+            d = min(_rights,
+                    key=lambda r: _m_dotid.hypot(
+                        float(r.get("x")) - fx,
+                        float(r.get("y")) - fy))
+            _how = (f"nearest right-* dot to the fit point "
+                    f"(cap_index={cap_index!r} unavailable or "
+                    f"unmatched among "
+                    f"{[str(r.get('id')) for r in _rights]})")
         return {"x": float(d.get("x")), "y": float(d.get("y")),
                 "method": "dot-id-right",
                 "dot_index": dots.index(d),
                 "dot_tag": str(d.get("tag") or ""),
                 "detail": ("dot id "
-                           f"{str(d.get('id'))!r} is the graded "
-                           "correct dot (right-*); distractors are "
-                           "wrong-*")}
-    if len(_rights) > 1:
-        return None
+                           f"{str(d.get('id'))!r} is a graded "
+                           f"correct dot (right-*): {_how}; "
+                           "distractors are wrong-*")}
 
     def _snap_to_dot(x, y, method, detail):
         # Iter-21, see docstring: snap ONLY on coincidence
@@ -12428,6 +12494,11 @@ def _s_worldle_play_capital(page, gid, day):
         return "partial", [name], \
             f"name played; {_pin_detail}"
     # ---- Q1 pinpoint, one pin per capital, prompt order ----
+    # Iter-52 (Defect B): per-capital landed state for the
+    # post-loop return — the loop must attempt EVERY capital.
+    _pins_landed = 0
+    _last_info = {}
+    _last_markers = (0, 0)
     for ci, c in enumerate(caps):
         lat, lon = c.get("lat"), c.get("lon")
         if lat is None or lon is None:
@@ -12618,7 +12689,8 @@ def _s_worldle_play_capital(page, gid, day):
             (_pin_probe or {}).get("dots") or [])
         _dots_before = len((_pin_probe or {}).get("dots") or [])
         _target = _worldle_capital_pick_pin_target(
-            _pin_probe, (px, py), c.get("name") or "")
+            _pin_probe, (px, py), c.get("name") or "",
+            cap_index=c.get("index"))
         # Iter-19: the dot-name attempt is logged UNCONDITIONALLY
         # with every dot's name evidence — attempted / dot found /
         # method chosen — so a future "dot-name never attempted"
@@ -12961,9 +13033,28 @@ def _s_worldle_play_capital(page, gid, day):
         # pin landed; the dispatcher win check (store name_ok +
         # pin_ok) still decides solved vs failed, so this return
         # can never upgrade a failed pin to solved.
-        return "attempted", [name], \
-            f"pin landed; arbitrate={_info} markers " \
-            f"{before_markers}->{after_markers}"
+        #
+        # Iter-52 (RESEARCH-2026-12-06-solvers §2, Defect B): the
+        # RC1 return sat at LOOP-BODY indent, so on dual-capital
+        # days the function exited after capital #1's pin and
+        # capital #2 was NEVER attempted — n_pin could never
+        # reach len(caps)==2 (Nov-26 Sri Lanka: pin #1 arbitrated
+        # delta/right True, mode still failed). A landed pin now
+        # CONTINUES the loop (the game advances its pinpoint
+        # prompt per capital); the explicit RC1 return moved
+        # AFTER the loop, so the no-implicit-None guarantee is
+        # preserved.
+        _pins_landed += 1
+        _last_info = _info
+        _last_markers = (before_markers, after_markers)
+        _dbg(gid, f"worldle capital pin {ci + 1}/{len(caps)} "
+                  f"landed for {c.get('name')!r}; "
+                  f"arbitrate={_info}")
+        continue
+    return "attempted", [name], \
+        f"pin landed; arbitrate={_last_info} markers " \
+        f"{_last_markers[0]}->{_last_markers[1]}; " \
+        f"pins landed {_pins_landed}/{len(caps)}"
 
 
 
@@ -15695,6 +15786,69 @@ def _worldle_populous_drag(page, gid, chip, slot, name):
     return _placed
 
 
+def _worldle_populous_guess_disabled(page):
+    """The game's OWN fill state for the populous round: is the
+    Guess button still disabled? True/False, or None when the
+    button cannot be read. (Iter-52: extracted from the inline
+    read in _s_worldle_play_populous so the enablement poll and
+    the recovery pass share the one read.)"""
+    try:
+        return page.evaluate("""() => {
+          const vis = e => e && e.offsetParent !== null;
+          const b = Array.from(document.querySelectorAll('button'))
+            .filter(vis)
+            .find(e => (e.innerText || '').trim().toLowerCase() === 'guess');
+          return b ? !!b.disabled : null;
+        }""")
+    except Exception:
+        return None
+
+
+def _worldle_populous_poll_guess_enabled(page, tries=8,
+                                         wait_ms=500):
+    """Poll the Guess button's enablement (the game's own fill
+    signal) until it reads enabled. Returns True on the first
+    enabled read; False after `tries` reads with none enabled
+    (a None/unreadable read never counts as enabled). Iter-52:
+    the Dec-3 failure read the button exactly once, immediately
+    after the drags, and failed the mode on that single read."""
+    for _i in range(max(1, int(tries))):
+        if _worldle_populous_guess_disabled(page) is False:
+            return True
+        if wait_ms:
+            try:
+                page.wait_for_timeout(wait_ms)
+            except Exception:
+                pass
+    return False
+
+
+def _worldle_populous_recovery_targets(page, want, probe,
+                                       contains_fn=None):
+    """Which cities get the ONE recovery re-drag (iter-52).
+
+    A city is a target when the slot-fill proxy does NOT confirm
+    its drop took. When the proxy confirms every city yet the
+    Guess button stayed disabled — the Dec-3 shape (4/4
+    proxy-placed, the game's store at 0/4) — the proxy and the
+    game's fill state disagree for at least one city and no
+    outside signal can name which, so every city is a candidate.
+    `contains_fn` is injectable for tests; the default is
+    _worldle_populous_slot_contains."""
+    _contains = contains_fn or _worldle_populous_slot_contains
+    _slots = {s.get("rank"): s for s in (probe.get("slots") or [])}
+    targets = []
+    for i, name in enumerate(want):
+        slot = _slots.get(i + 1) or {}
+        try:
+            placed = bool(_contains(page, slot, name))
+        except Exception:
+            placed = False
+        if not placed:
+            targets.append(name)
+    return targets if targets else list(want)
+
+
 def _s_worldle_play_populous(page, gid, day):
     """Populous cities: order the N most populous cities by population
     desc. N is read from the live prompt ("organise the N most
@@ -15755,10 +15909,22 @@ def _s_worldle_play_populous(page, gid, day):
     # Always drag, paired BY RANK (want[i] -> slot i). Never by
     # bucket label (slots 3 and 4 can both read '1M'), never the
     # click path (clicks do not register on this widget).
+    # Iter-52 (RESEARCH §2, populousCities): RE-PROBE before each
+    # drag. The pre-iter-52 code probed chips/slots ONCE and
+    # dragged every city from those frozen coordinates; any
+    # widget reflow/re-render after a placement silently
+    # invalidated the remaining chips' coordinates. The drag
+    # mechanics themselves are unchanged.
     _chip_by_name = {_nm(c.get("name")): c for c in _chips}
     for i, name in enumerate(want):
-        _chip = _chip_by_name.get(_nm(name))
-        _slot = _slots[i]
+        _fresh = _worldle_populous_probe(page, want)
+        _fresh_chips = {_nm(c.get("name")): c
+                        for c in (_fresh.get("chips") or [])}
+        _fresh_slots = {s.get("rank"): s
+                        for s in (_fresh.get("slots") or [])}
+        _chip = _fresh_chips.get(_nm(name)) \
+            or _chip_by_name.get(_nm(name))
+        _slot = _fresh_slots.get(i + 1) or _slots[i]
         if not _chip:
             return "failed", [], \
                 f"populous drag: chip not found for {name!r}"
@@ -15767,20 +15933,38 @@ def _s_worldle_play_populous(page, gid, day):
                 f"populous drag slot {_slot.get('rank')} shows no " \
                 f"{name!r} after 3 attempts"
         _dbg(gid, f"worldle populous drag slot {i}: want {name!r} placed")
-    # Guess is disabled while slots are empty — confirm it is
-    # enabled now before submitting.
-    try:
-        _guess_disabled = page.evaluate("""() => {
-          const vis = e => e && e.offsetParent !== null;
-          const b = Array.from(document.querySelectorAll('button'))
-            .filter(vis)
-            .find(e => (e.innerText || '').trim().toLowerCase() === 'guess');
-          return b ? !!b.disabled : null;
-        }""")
-    except Exception:
-        _guess_disabled = None
-    _dbg(gid, f"worldle populous guess disabled={_guess_disabled}")
-    if _guess_disabled:
+    # Guess is disabled while slots are empty — the game's OWN
+    # fill signal, and the authority over the per-drag visual
+    # proxy. Iter-52: POLL the enablement (the pre-iter-52 code
+    # read it exactly once and failed the mode immediately);
+    # if it stays disabled, re-probe, find the cities whose
+    # drop didn't take, and give each ONE recovery re-drag
+    # (the full drag ladder, DragEvent rung included), then
+    # poll again before failing.
+    _enabled = _worldle_populous_poll_guess_enabled(page)
+    _dbg(gid, "worldle populous guess enabled after drags: "
+              f"{_enabled}")
+    if not _enabled:
+        _rec_probe = _worldle_populous_probe(page, want)
+        _targets = _worldle_populous_recovery_targets(
+            page, want, _rec_probe)
+        _dbg(gid, "worldle populous recovery re-drag for "
+                  f"{_targets} (Guess still disabled after all "
+                  "drags; one recovery pass)")
+        _rec_chips = {_nm(c.get("name")): c
+                      for c in (_rec_probe.get("chips") or [])}
+        _rec_slots = {s.get("rank"): s
+                      for s in (_rec_probe.get("slots") or [])}
+        for _name in _targets:
+            _chip = _rec_chips.get(_nm(_name))
+            _slot = _rec_slots.get(want.index(_name) + 1)
+            if not _chip or not _slot:
+                continue
+            _worldle_populous_drag(page, gid, _chip, _slot, _name)
+        _enabled = _worldle_populous_poll_guess_enabled(page)
+        _dbg(gid, "worldle populous guess enabled after recovery "
+                  f"re-drag: {_enabled}")
+    if not _enabled:
         return "failed", [], \
             "populous cities: Guess still disabled after all drags"
     _s_worldle_submit_guarded(page, gid, "populousCities", ds)

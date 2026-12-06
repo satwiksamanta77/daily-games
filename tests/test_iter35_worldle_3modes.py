@@ -125,13 +125,22 @@ class TestCapitalDotIdIter35(unittest.TestCase):
         self.assertEqual((got["x"], got["y"]), (1090.0, 435.0))
 
     def test_two_right_dots_ambiguous_no_click(self):
+        # Iter-52 SUPERSEDES the iter-35 ambiguity rule: two
+        # right-* dots are the two capitals of a dual-capital day
+        # (RESEARCH-2026-12-06-solvers §2), not ambiguity. With
+        # no cities.json index supplied, the picker falls back to
+        # the NEAREST right-* dot — never None while a right dot
+        # exists, never a wrong-* dot. FIT=(1031.3,651.9):
+        # right-125 (1028,657) is ~6.1px away, right-124 ~24.5px.
         dots = [_dot(1044.0, 631.0, id="right-124"),
                 _dot(1028.0, 657.0, id="right-125")]
         probe = {"found": True, "dots": dots, "n_paths": 0, "n_dots": 2,
                  "in_fill": False, "corrected": None}
         got = R._worldle_capital_pick_pin_target(
             probe, self.FIT, "Ottawa")
-        self.assertIsNone(got)
+        self.assertIsNotNone(got)
+        self.assertEqual(got["method"], "dot-id-right")
+        self.assertEqual((got["x"], got["y"]), (1028.0, 657.0))
 
     def test_dot_id_excluded_from_dot_name_id_source(self):
         # A grading id must never match as a NAME: a dot whose only
