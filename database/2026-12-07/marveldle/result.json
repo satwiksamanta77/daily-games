@@ -28,16 +28,15 @@
    "cost": 0
   },
   "captions": {
-   "status": "deferred",
-   "reason": "<HttpError 403 when requesting https://youtube.googleapis.com/upload/youtube/v3/captions?part=snippet&alt=json&uploadType=multipart returned \"The request cannot be completed because you have exceeded ",
+   "status": "done",
+   "reason": "",
    "cost": 0
   }
  },
  "enrichment_deferred": [
   "thumbnail",
   "playlist",
-  "comment",
-  "captions"
+  "comment"
  ],
  "quota_estimate": {
   "upload_calls": 1,
