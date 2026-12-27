@@ -1,215 +1,355 @@
 {
   "cookies": [
     {
+      "name": "_GRECAPTCHA",
+      "value": "09AKhCRwjVYdddiINi0h6iiZmFc6FKTEC2vyKLH9mpgpzf1_8CGS__tWT4baR5EuTSWZCwQjnnKr7FQMADLS6JPbA",
+      "domain": "www.google.com",
+      "path": "/recaptcha",
+      "expires": 1813928380.032909,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_li_ss",
+      "value": "CgA",
+      "domain": "i.liadm.com",
+      "path": "/s",
+      "expires": 1800968381.624334,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
       "name": "_qp_purged",
       "value": "1",
-      "domain": "spotle.io",
+      "domain": "wafflegame.net",
       "path": "/",
-      "expires": 1798380015.660056,
+      "expires": 1798379979.591038,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
+    },
+    {
+      "name": "gamera_user_id",
+      "value": "d1895203-0139-473b-a370-203d3eeb9fa8",
+      "domain": "wafflegame.net",
+      "path": "/",
+      "expires": 1829815501,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_li_dcdm_c",
+      "value": ".wafflegame.net",
+      "domain": ".wafflegame.net",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_lc2_fpi",
+      "value": "babc6e849445--01marwz57q26d670n40bp9hyhm",
+      "domain": ".wafflegame.net",
+      "path": "/",
+      "expires": 1832936380.63876,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_lc2_fpi_meta",
+      "value": "%7B%22w%22%3A1798279501047%7D",
+      "domain": ".wafflegame.net",
+      "path": "/",
+      "expires": 1832936380.638817,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_lr_env_src_ats",
+      "value": "false",
+      "domain": "wafflegame.net",
+      "path": "/",
+      "expires": 1800871501,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "TDID",
+      "value": "14264585-8b2b-49e6-b0d5-b294d35334d6",
+      "domain": ".adsrvr.org",
+      "path": "/",
+      "expires": 1829912382.28425,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lidid",
+      "value": "66ecc0ce-40f2-466a-80c3-a1046513c88c",
+      "domain": ".liadm.com",
+      "path": "/",
+      "expires": 1832936381.544605,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_lc2_fpi_js",
+      "value": "babc6e849445--01marwz57q26d670n40bp9hyhm",
+      "domain": ".wafflegame.net",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "ck",
+      "value": "6b310bbd975bed5e69a6662e",
+      "domain": ".go.affec.tv",
+      "path": "/",
+      "expires": 1829912381.918269,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
     },
     {
       "name": "_ga",
-      "value": "GA1.1.505252758.1798376416",
-      "domain": ".spotle.io",
+      "value": "GA1.1.896997420.1798279502",
+      "domain": ".wafflegame.net",
       "path": "/",
-      "expires": 1832936415.879962,
+      "expires": 1832936381.304245,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
     },
     {
-      "name": "usprivacy",
-      "value": "1---",
-      "domain": "spotle.io",
+      "name": "A3",
+      "value": "d=AQABBL0LMWsCENoHkQE6hcAbjjzRKcDb4K0FEgEBAQFdMms6a9w20iMA_eMDAA&S=AQAAAskhQRpLDU9U5NirLMxBEYw",
+      "domain": ".yahoo.com",
       "path": "/",
-      "expires": 1832072416.282631,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "ad_clicker",
-      "value": "false",
-      "domain": "spotle.io",
-      "path": "/",
-      "expires": 1832936416.441355,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "_pubcid",
-      "value": "437f69c6-9101-4017-89a3-264b7740cba9",
-      "domain": ".spotle.io",
-      "path": "/",
-      "expires": 1821704416,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "_cc_dc",
-      "value": "0",
-      "domain": ".crwdcntrl.net",
-      "path": "/",
-      "expires": 1821704940.568741,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "_cc_id",
-      "value": "7a69e2328635acaf001846e42606cff1",
-      "domain": ".crwdcntrl.net",
-      "path": "/",
-      "expires": 1821704940.850375,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "_cc_id",
-      "value": "7a69e2328635acaf001846e42606cff1",
-      "domain": ".spotle.io",
-      "path": "/",
-      "expires": 1821704416,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "cf_clearance",
-      "value": "CvoT1ZIieE64XAg8YPhFgYWe_NVQmi79xO7HX-uW6dK0bV9K6dwIjTSHyPrtn4ys0jBIrOvDSVBFYY6yR8U7Wmq04JtevBB-UHgUhZed6IEGVH5vbkC9s89ukBXxfXScYL5X3O4o5jQgwFtAkTVdOZ0HDA2hVFMciccXbMx0WdUTtRGgrLCGAHhmHBCaH2Lwj1INPgckbQtVQ-1LusboeIh4WIiVPI5pAp_34kHld766bjCWYMJAh0tf0vl2b5f3uv-SLmmfH322YIE2FlI-TN6EWZ_vK7ucrlPqDdIGZK0kssagOnatLctQHJehSJ4-ZToPVYmzb6mBOlgihtgxJrNTTulJRpuUh97FZWCoH4U1-Pxwq0W7lt1y5t6Msg5IBmWmsUXccUlhUmGGukG-Zwvvm65xkZvBwTGa5Ft5vVm4NTihngxsfC_lOW0PLbi9RCuRu2YFMUEM__aW8q3KjQt5GqQz2Qlrwkj1zzRy7Hu2P7aSo1TAMLQQm0oqPiysb2jbx3MQ9jHIqCPQ7UrvK9fKyKukpplkH28vdplzjjyJPPHfM1qe14VC-yOQNesltXLm9dyE13ddtjIwb8CEDuhqu5ZPxuDuoO30Zev8eHBFhO6cCr2q-zq6KzMjMz8yTwReRmtFlBM2ase68IDeOnk_-3YD9SZETpsUES1CVn_oySaSDZ9-z3mIPfXAG0T9HwUL3ObTrXS-7YmetYpOqE_CdoX8hXjOpWoiu25F3jGt6yuqLROpaAClqmvba8d1KDuOF77IUXYsVI3Plcdmb8f3K6mka5wJ_k4Y1RBEev7d6cTJTZC18Uivf5Ys4f0Pmxq9IeyBeHZczrfT44FfBWzu9ynSPahxY1-7R7frnjPaRqgRRP00e3lVAYuZ5LAsQQjvaa9j8orsPenYBqRzOye9tSWnkdBAB5QT2vy-u8SRzDaYOEK14dB8kqurIdIiMRqcRfXzRzrLpkMWXrj8zO0Lxa0FxMDgkGNypak99PbX306oRYSwpoPPeM0kMD97jxkRREIVMTJVorEcBlLbUQUQmuWcDtc0jstsNDcQFR9Onohf7UNtYepED7RBigoPlh6_VR4fKvDgPr9UtimvYZm9yx2aBpMj7LxifupykU2VYLEVQtQwv82vSKV62eYxja0jvcr6HxRCRSaok7HCFrHJUi0AE0Q33iQaU1PVfHGKdGsrxv522-B0iwAj7hoEdmKLI0fdzdLeQ3Zy_AzmqNdHuN54L9BQZXdDiFFyOV7giNiuhw1U_q13qMdRNmMeUNY",
-      "domain": ".intergient.com",
-      "path": "/",
-      "expires": 1829912416.605425,
+      "expires": 1829933981.312802,
       "httpOnly": true,
       "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_li_ss",
+      "value": "CgA",
+      "domain": ".wafflegame.net",
+      "path": "/",
+      "expires": 1832936381.639843,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "XANDR_PANID",
+      "value": "7iQ3dUOa3PRBklX_fW0bX2mglat2baeuRzW0cGA8DyyEoEgleNYGqDATClOFtP0EvEpVUi6wbapkYDY23UQCIPKuvYkbvCQl9Y60KCPGE08.",
+      "domain": ".adnxs.com",
+      "path": "/",
+      "expires": 1806152414.024431,
+      "httpOnly": false,
+      "secure": true,
       "sameSite": "None",
-      "partitionKey": "https://spotle.io",
+      "partitionKey": "https://wafflegame.net",
       "_crHasCrossSiteAncestor": true
     },
     {
-      "name": "__cf_bm",
-      "value": "jcdMg_duBhvDtPSjMysvHZv1ORjpjYXkZLiuSbE0SV4-1798376416.5932565-1.0.1.1-59LNCMl2nDE7yU1dKW4M9vLzq43gV3iBVSCur8Y1MPyldkZLkdgqhiDge9ppwKaeAEVqcDhg3MdEXuQ6OVdNMsVmLHpEkjxVqi69lGGhKzRFhoQ_UyaMq46BFL63UYf2",
-      "domain": ".intergient.com",
+      "name": "uuid2",
+      "value": "4446996927428679601",
+      "domain": ".adnxs.com",
       "path": "/",
-      "expires": 1798378216.605493,
-      "httpOnly": true,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://spotle.io",
-      "_crHasCrossSiteAncestor": true
-    },
-    {
-      "name": "SERVERID",
-      "value": "20861~DM",
-      "domain": ".eyeota.net",
-      "path": "/",
-      "expires": 1798377016.637107,
+      "expires": 1806152414.024532,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
-    },
-    {
-      "name": "FCCDCF",
-      "value": "%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5B32%2C%22%5B%5C%22f39405e0-e894-42b1-91d5-3ae710ba22fa%5C%22%2C%5B1798376416%2C611000000%5D%5D%22%5D%5D%5D",
-      "domain": ".spotle.io",
-      "path": "/",
-      "expires": 1832072416,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "spotle_omark_from",
-      "value": "MUSIC~winter",
-      "domain": "spotle.io",
-      "path": "/",
-      "expires": 1798376438.973375,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "panoramaId_expiry",
-      "value": "1798462816804",
-      "domain": ".spotle.io",
-      "path": "/",
-      "expires": 1798462816,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "panoramaId",
-      "value": "120df16070925d4ffef5db8f1e97a9fb927a03cab054adc781e1fb67a7b80995",
-      "domain": ".spotle.io",
-      "path": "/",
-      "expires": 1798462816,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "panoramaIdType",
-      "value": "panoDevice",
-      "domain": ".spotle.io",
-      "path": "/",
-      "expires": 1798462816,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
     },
     {
       "name": "ccuid",
-      "value": "af12c87b-c65d-499f-ac59-e61fc1b758fe",
+      "value": "e85e62e5-2355-45e5-8430-a6cbf62237d5",
       "domain": ".ccgateway.net",
       "path": "/",
-      "expires": 1806066017.199685,
+      "expires": 1806065981.939347,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "ccsid",
-      "value": "c6a7549e-8389-458f-9a66-0963820bfae8",
+      "value": "232be37b-da79-4657-94d1-2dbf91fab01d",
       "domain": ".ccgateway.net",
       "path": "/",
-      "expires": 1798378217.199802,
+      "expires": 1798378181.939433,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "FCNEC",
-      "value": "%5B%5B%22AKsRol8TZwU1k93-ww2U2sVd2_IurqzKXkwIDn5zZmv3J_XeVzn0694X62ZmJ4hJFOagVgjiSe1CP3lOrV9YovvcY05N6_Ybqw%3D%3D%22%5D%5D",
-      "domain": ".spotle.io",
+      "name": "pt",
+      "value": "eyJhbiI6eyJkdCI6MTc5ODM3NjM4MSwiaWQiOiI0NDQ2OTk2OTI3NDI4Njc5NjAxIiwibHMiOjE3OTgzNzYzODF9LCJ0ZCI6eyJkdCI6MTc5ODM3NjM4MSwiaWQiOiIxNDI2NDU4NS04YjJiLTQ5ZTYtYjBkNS1iMjk0ZDM1MzM0ZDYiLCJscyI6MTc5ODM3NjM4MX0sInYiOjB9|1798376381|29752c556dedd083b9b85937b5379c758dad1939",
+      "domain": ".go.affec.tv",
       "path": "/",
-      "expires": 1829912417,
-      "httpOnly": false,
-      "secure": false,
-      "sameSite": "Lax"
-    },
-    {
-      "name": "_au_1d",
-      "value": "AU1D-0100-001798376418-JUJZFMIN-P5VA",
-      "domain": ".spotle.io",
-      "path": "/",
-      "expires": 1829912417.733825,
+      "expires": 1806152381.918314,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
     {
+      "name": "_au_1d",
+      "value": "AU1D-0100-001798279501-W6HNQ5C9-EUAW",
+      "domain": ".wafflegame.net",
+      "path": "/",
+      "expires": 1829912382.030713,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "IDE",
+      "value": "AHWqTUmEkU213X2UJ7JOvnQfE3zQ7kg6dEn-DL-VRtLTvYeP-09sgmpUBsjUp0Fzejs",
+      "domain": ".doubleclick.net",
+      "path": "/",
+      "expires": 1832936382.069213,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "khaos",
+      "value": "MY5UV5AZ-E-JPE0",
+      "domain": ".rubiconproject.com",
+      "path": "/",
+      "expires": 1829912382.119768,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "khaos_p",
+      "value": "MY5UV5AZ-E-JPE0",
+      "domain": ".rubiconproject.com",
+      "path": "/",
+      "expires": 1829912382.119802,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wafflegame.net",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "__uis",
+      "value": "e75e9aaa-74a6-4056-b757-ed9a5c654b58",
+      "domain": ".go.sonobi.com",
+      "path": "/",
+      "expires": 1829912381.121381,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "HAPLB8G",
+      "value": "s86216|azELw",
+      "domain": ".go.sonobi.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "dsp_pub_common",
+      "value": "b85ee363-c4a2-46af-8ed9-fbe66e6417fc#1798376382076",
+      "domain": ".cpx.to",
+      "path": "/",
+      "expires": 1829912382.129805,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TapAd_TS",
+      "value": "1798376382111",
+      "domain": ".tapad.com",
+      "path": "/",
+      "expires": 1803560382.347208,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "TapAd_DID",
+      "value": "ed6c600a-56ee-4e02-9539-b001ed5b909b",
+      "domain": ".tapad.com",
+      "path": "/",
+      "expires": 1803560382.347274,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KTPCACOOKIE",
+      "value": "true",
+      "domain": ".pubmatic.com",
+      "path": "/",
+      "expires": 1806152382.145134,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "uid",
+      "value": "3509998763136880907",
+      "domain": ".turn.com",
+      "path": "/",
+      "expires": 1813928383.151128,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "i",
+      "value": "aacde767-8f26-4574-a8af-8b24f806a8a7|1798376382",
+      "domain": ".openx.net",
+      "path": "/",
+      "expires": 1829912382.278118,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "KADUSERCOOKIE",
+      "value": "47C16178-DA92-4010-97A1-706698B2CD71",
+      "domain": ".pubmatic.com",
+      "path": "/",
+      "expires": 1829912382.21892,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "tuuid_lu",
+      "value": "1798376382",
+      "domain": ".360yield.com",
+      "path": "/",
+      "expires": 1806152382.269261,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
       "name": "au_id",
-      "value": "AU1D-0100-001798376418-JUJZFMIN-P5VA",
+      "value": "AU1D-0100-001798279501-W6HNQ5C9-EUAW",
       "domain": ".ad.gt",
       "path": "/",
-      "expires": 1829912417.777472,
+      "expires": 1829912382.236129,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
@@ -225,135 +365,205 @@
       "sameSite": "None"
     },
     {
-      "name": "TDID",
-      "value": "637dfeb0-c4f7-4fc8-abd6-52b7de9d3e40",
-      "domain": ".adsrvr.org",
+      "name": "_cc_dc",
+      "value": "0",
+      "domain": ".crwdcntrl.net",
       "path": "/",
-      "expires": 1829912417.83708,
+      "expires": 1821701340.26261,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "uid",
-      "value": "8171097884714388187",
-      "domain": ".turn.com",
+      "name": "_cc_id",
+      "value": "91085e96a3fe7d0ccdf9c7f2ac4aaa8a",
+      "domain": ".crwdcntrl.net",
       "path": "/",
-      "expires": 1813928417.832619,
+      "expires": 1821701340.262651,
       "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "FCCDCF",
+      "value": "%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5B32%2C%22%5B%5C%225edb7e34-98ee-4289-970d-ebcc01318bb6%5C%22%2C%5B1798279501%2C208000000%5D%5D%22%5D%2C%5B13%2C%22%5B%5C%22DBABL~BVQqAAAAAg%5C%22%2C%5B%5B7%2C%5B1798376380%2C909029000%5D%5D%5D%5D%22%5D%5D%5D",
+      "domain": ".wafflegame.net",
+      "path": "/",
+      "expires": 1831975502,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "tuuid",
+      "value": "3c9b1097-3822-4dbe-9a20-40b7b4b33f48",
+      "domain": ".360yield.com",
+      "path": "/",
+      "expires": 1806152382.269228,
+      "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
       "name": "TDCPM",
-      "value": "CAEYBSABKAIyCwi21fvlgonyPxAFOAE.",
+      "value": "CAESFAoFdGFwYWQSCwiiiYLm6YjyPxAFGAEgASgCMgsI9P-Ek4CJ8j8QBTgBWgV0YXBhZGAC",
       "domain": ".adsrvr.org",
       "path": "/",
-      "expires": 1829912417.837143,
+      "expires": 1829912382.284286,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
+    },
+    {
+      "name": "FCNEC",
+      "value": "%5B%5B%22AKsRol9FPh8EH_d1Y349T9R6VooBIidZ9brvjbpcwLcSNt2NNydItFXRVpKP2WNY66tEZVPQX24aVyiWJXnqP-k7QcUsO4SvuQ%3D%3D%22%5D%5D",
+      "domain": ".wafflegame.net",
+      "path": "/",
+      "expires": 1829815502,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
     },
     {
       "name": "audit_p",
-      "value": "1|r2IT6JS5kQyd129SLR4XCnDFoFRoSfLLHs3sgChEbR4JLRla3cv8ULl4hgjeFA2B6sbN9MpUwsAVbvvNSg8qX/eSBtgvMl6fR2JOlyX4Nn1pvbjQna2Ga7l4hgjeFA2B/m1D3ju9n28kFicHCKTrnPJplWVVygUKcCygDcYSdD+WXpy4jszFlaZr5ZVxLWDe",
+      "value": "1|zj9fDkkqWJ2SrYLhuKSHnMgkZ65XNVsxRb2xZGt/h0MYRHAECmoJJoS4ZHmrG1/Y078IEpO8CYBCbuL7wqM7W24/AOYgyMTzmjbisE4m2Mfme0rGRDIQp96E1lKISi+atYsZPtqiHWumHK5LUyYm+y8uWUseK0dJfY0V14FIbwNNc4QTpadywtzpQ7vzkXQ/",
       "domain": ".rubiconproject.com",
       "path": "/",
-      "expires": 1829912417.83909,
+      "expires": 1829912382.33954,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None",
-      "partitionKey": "https://spotle.io",
-      "_crHasCrossSiteAncestor": true
-    },
-    {
-      "name": "khaos",
-      "value": "MY5UVWV7-Z-7P8F",
-      "domain": ".rubiconproject.com",
-      "path": "/",
-      "expires": 1829912417.839124,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "khaos_p",
-      "value": "MY5UVWV7-Z-7P8F",
-      "domain": ".rubiconproject.com",
-      "path": "/",
-      "expires": 1829912417.839141,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None",
-      "partitionKey": "https://spotle.io",
+      "partitionKey": "https://wafflegame.net",
       "_crHasCrossSiteAncestor": true
     },
     {
       "name": "audit",
-      "value": "1|r2IT6JS5kQyd129SLR4XCnDFoFRoSfLLHs3sgChEbR4JLRla3cv8ULl4hgjeFA2B6sbN9MpUwsAVbvvNSg8qX/eSBtgvMl6fR2JOlyX4Nn1pvbjQna2Ga7l4hgjeFA2B/m1D3ju9n28kFicHCKTrnPJplWVVygUKcCygDcYSdD+WXpy4jszFlaZr5ZVxLWDe",
+      "value": "1|zj9fDkkqWJ2SrYLhuKSHnMgkZ65XNVsxRb2xZGt/h0MYRHAECmoJJoS4ZHmrG1/Y078IEpO8CYBCbuL7wqM7W24/AOYgyMTzmjbisE4m2Mfme0rGRDIQp96E1lKISi+atYsZPtqiHWumHK5LUyYm+y8uWUseK0dJfY0V14FIbwNNc4QTpadywtzpQ7vzkXQ/",
       "domain": ".rubiconproject.com",
       "path": "/",
-      "expires": 1829912417.839156,
+      "expires": 1829912382.339588,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "IDE",
-      "value": "AHWqTUkjWCQG9ck-1-aJ6h0IZJuNV1BGI0eWDV9SCYqQZqT8zA7K1jfrV1fE5NdRlu0",
-      "domain": ".doubleclick.net",
+      "name": "TapAd_3WAY_SYNCS",
+      "value": "1!8676",
+      "domain": ".tapad.com",
       "path": "/",
-      "expires": 1832936417.852429,
+      "expires": 1803560382.34729,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "amuid2",
+      "value": "e3cd4ebf-6d18-43c8-8d70-9fb7004cd0d6",
+      "domain": ".a-mo.net",
+      "path": "/",
+      "expires": 1829912382.432139,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "XANDR_PANID",
-      "value": "DQDpfB75nT0PHHzy6kLlAPiTdS7OjVS1PDMrIvg13i42W48pMfonPhAaGzDFuICks7sqPVwUiVTuspVi18P0Td0ECyDFpLVHBpOkUBfAT2k.",
-      "domain": ".adnxs.com",
+      "name": "sd_amuid2",
+      "value": "e3cd4ebf-6d18-43c8-8d70-9fb7004cd0d6",
+      "domain": ".prebid.a-mo.net",
       "path": "/",
-      "expires": 1806152417.916594,
-      "httpOnly": false,
+      "expires": 1829912382.432153,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "pamuid2",
+      "value": "e3cd4ebf-6d18-43c8-8d70-9fb7004cd0d6",
+      "domain": ".a-mo.net",
+      "path": "/",
+      "expires": 1829912382.432173,
+      "httpOnly": true,
       "secure": true,
       "sameSite": "None",
-      "partitionKey": "https://spotle.io",
+      "partitionKey": "https://wafflegame.net",
       "_crHasCrossSiteAncestor": true
     },
     {
-      "name": "uuid2",
-      "value": "673301370512111974",
-      "domain": ".adnxs.com",
+      "name": "psd_amuid2",
+      "value": "e3cd4ebf-6d18-43c8-8d70-9fb7004cd0d6",
+      "domain": ".prebid.a-mo.net",
       "path": "/",
-      "expires": 1806152417.916644,
+      "expires": 1829912382.432195,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None",
+      "partitionKey": "https://wafflegame.net",
+      "_crHasCrossSiteAncestor": true
+    },
+    {
+      "name": "dsp_rubicon",
+      "value": "MY5UV5AZ-E-JPE0#1798376382386",
+      "domain": ".cpx.to",
+      "path": "/",
+      "expires": 1829912382.438415,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "i",
-      "value": "1f57926a-aede-487b-a405-1666ea37a058|1798376417",
-      "domain": ".openx.net",
+      "name": "__gads",
+      "value": "ID=3fa83098fa36989b:T=1798376382:RT=1798376382:S=ALNI_MaFod-lhRu2vU9bGTtWO37ZCYJHSA",
+      "domain": ".wafflegame.net",
       "path": "/",
-      "expires": 1829912418.697623,
+      "expires": 1832072382,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "__uis",
-      "value": "6924f8ca-cc65-4520-a473-610bae51965e",
-      "domain": ".go.sonobi.com",
+      "name": "__gpi",
+      "value": "UID=00001775350b7852:T=1798376382:RT=1798376382:S=ALNI_MaHy14YkE-TvolChS7u5Z-ds-zndA",
+      "domain": ".wafflegame.net",
       "path": "/",
-      "expires": 1829912417.898287,
+      "expires": 1832072382,
       "httpOnly": false,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "HAPLB3G",
-      "value": "s3526|azEL5",
-      "domain": ".go.sonobi.com",
+      "name": "__eoi",
+      "value": "ID=edaeaa596d62fce7:T=1798376382:RT=1798376382:S=AIbYwBJvz5OvYWPlflw_-NuQLa7H",
+      "domain": ".wafflegame.net",
+      "path": "/",
+      "expires": 1813928382,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "u",
+      "value": "1a7f1f16-5282-496d-aff6-75570bfda228",
+      "domain": "edge.venatusmedia.com",
+      "path": "/",
+      "expires": 1829912384.269441,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "st_uid",
+      "value": "01a2b795-e3cd-7778-b7df-f21907a5e434",
+      "domain": ".seedtag.com",
+      "path": "/",
+      "expires": 1829480383.455466,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "st_usi",
+      "value": "1",
+      "domain": ".seedtag.com",
       "path": "/",
       "expires": -1,
       "httpOnly": false,
@@ -361,121 +571,141 @@
       "sameSite": "None"
     },
     {
-      "name": "tuuid",
-      "value": "be7c48f6-63d0-4012-ad29-e9d74941a9d9",
-      "domain": ".360yield.com",
+      "name": "browser_id",
+      "value": "58e33abf-9f81-4338-7abc-52fa4b605b96",
+      "domain": ".rqtrk.eu",
       "path": "/",
-      "expires": 1806152418.082138,
+      "expires": 1829912383.993557,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "zsc",
+      "value": "%E1p%2F%98yy%BC%FD%5E%EBW%C7%BF%95%00%870%7BK%C9d%D4b%B1+K%81%5B%9E~%7F%8B%22%BEZ~%81%A3%D3%D4%DE%605%04%A3Z%DA%85L%C1%0F%F9%C5%90%8D%DF%D3%E5HF%17%C7%2B%AC%14%13%A1A%EB%7C%D3%22Lh%17%08%3Dn%40%F4%2BvN%85%B5%87%5B%CC%17%C5%F8%0A%9F%9B%052%1B%AC%A6%1Cs%C9f%D7O%04%5D%1By%02%2A%5E%9C%BB%08%B9%E4tCi",
+      "domain": ".rqtrk.eu",
+      "path": "/",
+      "expires": 1798462783.469074,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "rud",
+      "value": "H4sIAAAAAAAA_-MSNrQ0N7I0sjA1Mjc2Njc3NjQyMRDiM9S1rEp0NXYNdXKuTMwAAI7HTL4lAAAA",
+      "domain": ".rfihub.com",
+      "path": "/",
+      "expires": 1832072383.529455,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "ruds",
+      "value": "H4sIAAAAAAAA_-MSNrQ0N7I0sjA1Mjc2Njc3NjQyMRDiM9S1rEp0NXYNdXKuTMwAAI7HTL4lAAAA",
+      "domain": ".rfihub.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "eud",
+      "value": "H4sIAAAAAAAA_3vFyGtobmlhbG5mbGFsamAJAF0YLeEQAAAA",
+      "domain": ".rfihub.com",
+      "path": "/",
+      "expires": 1832072383.529512,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "dsp_ZTP",
+      "value": "58e33abf-9f81-4338-7abc-52fa4b605b96#1798376383518",
+      "domain": ".cpx.to",
+      "path": "/",
+      "expires": 1829912383.572163,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "tuuid_lu",
-      "value": "1798376418",
-      "domain": ".360yield.com",
+      "name": "prism_dsp_uid",
+      "value": "0e149f60fde143c283f4056a3a56e958",
+      "domain": "prism-tracking.pacvue.com",
       "path": "/",
-      "expires": 1806152418.082506,
+      "expires": 1800968383.654023,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "id5",
-      "value": "a7764237-96d9-7ece-a4fe-c32d411902e2#1798376417702#2",
-      "domain": ".id5-sync.com",
+      "name": "viewer_token",
+      "value": "1331d27d-7a3e-4e11-81d0-19c808e196be",
+      "domain": ".csync.loopme.me",
       "path": "/",
-      "expires": 1806152418.192851,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "tluid",
-      "value": "2422943182748116036781",
-      "domain": ".3lift.com",
-      "path": "/",
-      "expires": 1806152418.445348,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "instUid",
-      "value": "4ff5a665-08da-4298-a651-3ecc0cde6115",
-      "domain": ".ingage.tech",
-      "path": "/",
-      "expires": 1806152419.001415,
+      "expires": 1806152383.765074,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "3pi",
-      "value": "@AAIAAAMAAACqazEL4px9O20BAAAH_2sxC-IzYloEAQAAAXFrMQvj3pmqAQE",
-      "domain": ".id5-sync.com",
+      "name": "flashtalkingad1",
+      "value": "\"GUID=69351F7FB9C94C\"",
+      "domain": ".flashtalking.com",
       "path": "/",
-      "expires": 1806152419.176617,
+      "expires": 1832540384.007742,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "__amc",
+      "value": "2_1798376382_1798376414",
+      "domain": ".prebid.a-mo.net",
+      "path": "/",
+      "expires": 1829912414.111165,
       "httpOnly": true,
       "secure": true,
       "sameSite": "None"
     },
     {
-      "name": "cf",
-      "value": "gif",
-      "domain": ".id5-sync.com",
+      "name": "_gcl_au",
+      "value": "1.1.1113265879.1798279502.794350874.1798279502.1798279545",
+      "domain": ".wafflegame.net",
       "path": "/",
-      "expires": 1798376719.176728,
+      "expires": 1806055502,
       "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
+      "secure": false,
+      "sameSite": "Lax"
     },
     {
-      "name": "cip",
-      "value": "483",
-      "domain": ".id5-sync.com",
+      "name": "pid",
+      "value": "b9f65122-61f3-439b-b6ef-b09700c89dee",
+      "domain": ".wafflegame.net",
       "path": "/",
-      "expires": 1798376719.176749,
+      "expires": 1832936425.298502,
       "httpOnly": false,
       "secure": true,
-      "sameSite": "None"
+      "sameSite": "Strict"
     },
     {
-      "name": "cnac",
-      "value": "4",
-      "domain": ".id5-sync.com",
+      "name": "stat",
+      "value": "%7B%22p%22%3A1%2C%22s%22%3A4%2C%22sk%22%3A1%2C%22b%22%3A1%2C%22l%22%3A1801%2C%22dst%22%3A%5B0%2C0%2C0%2C0%2C0%2C1%2C0%5D%7D",
+      "domain": ".wafflegame.net",
       "path": "/",
-      "expires": 1798376719.176769,
+      "expires": 1832936425.29864,
       "httpOnly": false,
       "secure": true,
-      "sameSite": "None"
+      "sameSite": "Strict"
     },
     {
-      "name": "car",
-      "value": "5",
-      "domain": ".id5-sync.com",
+      "name": "_ga_97Z6GJJEY9",
+      "value": "GS2.1.s1798279501$o1$g1$t1798279545$j18$l0$h0",
+      "domain": ".wafflegame.net",
       "path": "/",
-      "expires": 1798376719.176788,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "gdpr",
-      "value": "0|",
-      "domain": ".id5-sync.com",
-      "path": "/",
-      "expires": 1798376719.176804,
-      "httpOnly": false,
-      "secure": true,
-      "sameSite": "None"
-    },
-    {
-      "name": "_ga_HNK31HM2H9",
-      "value": "GS2.1.s1798376415$o1$g0$t1798376423$j52$l0$h0",
-      "domain": ".spotle.io",
-      "path": "/",
-      "expires": 1832936423.986057,
+      "expires": 1832936425.363321,
       "httpOnly": false,
       "secure": false,
       "sameSite": "Lax"
@@ -483,223 +713,224 @@
   ],
   "origins": [
     {
-      "origin": "https://spotle.io",
+      "origin": "https://wafflegame.net",
       "localStorage": [
         {
+          "name": "settings",
+          "value": "{\"highcontrast\":false,\"darkmode\":false,\"localTimezoneEnabled\":false}"
+        },
+        {
           "name": "au/sid",
-          "value": "{\"v\":\"AU1S-0100-001798376418-FWXFSVI1-7B4F\",\"e\":1798378217809}"
+          "value": "{\"v\":\"AU1S-0100-001798279501-2M0K7JDK-7TEE\",\"e\":1798281300916}"
         },
         {
-          "name": "spotle_shuffle_move_rule",
-          "value": "2"
+          "name": "state",
+          "value": "{\"solution\":[\"S\",\"H\",\"E\",\"E\",\"N\",\"H\",\"M\",\"O\",\"A\",\"F\",\"O\",\"O\",\"T\",\"F\",\"J\",\"C\",\"T\",\"H\",\"I\",\"G\",\"H\"],\"puzzle\":[\"S\",\"H\",\"E\",\"E\",\"N\",\"H\",\"M\",\"O\",\"A\",\"F\",\"O\",\"O\",\"T\",\"F\",\"J\",\"C\",\"T\",\"H\",\"I\",\"G\",\"H\"],\"swapsRemaining\":4,\"gameNumber\":1801,\"nextPuzzle\":\"2026-12-28T00:00:00.000Z\",\"startTime\":1798279500323}"
         },
         {
-          "name": "_pw_pwheid_segment_ids_purged",
-          "value": "true"
+          "name": "aps:70247b00-ff8f-4016-b3ab-8344daf96e09:sessionMarker/marker",
+          "value": "33f9e9f9-83fc-489a-a021-7f3947e1f333_2026-12-26T10:05:00.760Z"
         },
         {
-          "name": "OPTABLE_TARGETING_dQBzAC4AZQBkAGcAZQAuAG8AcAB0AGEAYgBsAGUALgBjAG8ALwBwAGwAYQB5AHcAaQByAGUA",
-          "value": "{\"user\":[],\"audience\":[{\"provider\":\"optable.co\",\"ids\":[],\"keyspace\":\"optable\",\"rtb_segtax\":5001}],\"ortb2\":{\"user\":{\"data\":[{\"id\":\"optable.co\"}]}},\"refs\":{}}"
+          "name": "__tamLIResolveResult",
+          "value": "%7B%7D"
         },
         {
-          "name": "currentGameDate",
-          "value": "12/27/2026"
+          "name": "__amuidpb",
+          "value": "e3cd4ebf-6d18-43c8-8d70-9fb7004cd0d6"
         },
         {
-          "name": "pw_intent_iq_partner_id",
-          "value": "1477556550"
+          "name": "vms--mod-geo",
+          "value": "{\"storedValue\":{\"data\":{\"countryCode\":\"US\",\"subdivisionCode\":\"IA\"},\"priority\":1},\"createdAt\":1798279501402,\"expiresIn\":-1}"
         },
         {
-          "name": "OPTABLE_SPLIT_TEST",
-          "value": "{\"id\":\"production\",\"trafficPercentage\":95}"
+          "name": "stats",
+          "value": "{\"results\":[{\"i\":1801,\"s\":4}],\"uuid\":\"b9f65122-61f3-439b-b6ef-b09700c89dee\",\"playerId\":\"b9f65122-61f3-439b-b6ef-b09700c89dee\"}"
         },
         {
-          "name": "_GESPSK-esp.criteo.com",
-          "value": "[\"esp.criteo.com\",null,1798376416738,null,null,null,null,null,null,[109]]"
-        },
-        {
-          "name": "OPTABLE_PASSPORT_dQBzAC4AZQBkAGcAZQAuAG8AcAB0AGEAYgBsAGUALgBjAG8ALwBwAGwAYQB5AHcAaQByAGUA",
-          "value": "eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJpZCI6InY6NHR2cE1FeDFVYk04ZWhJelhMWkJGaSIsIm5ldyI6ZmFsc2UsImV4cCI6MTgwMDk2ODQxNn0."
-        },
-        {
-          "name": "played",
-          "value": "1"
-        },
-        {
-          "name": "_cc_id",
-          "value": "7a69e2328635acaf001846e42606cff1"
+          "name": "_gcl_ls",
+          "value": "{\"schema\":\"gcl\",\"version\":1,\"gcl_ctr\":{\"value\":{\"value\":1,\"timeouts\":0,\"errors\":0,\"eopCount\":0,\"creationTimeMs\":1798279545407},\"expires\":1806055545407},\"gsid_dc\":{\"value\":{\"joinId\":\"O-TBo5tjtd8Y1zLgD0QAolFIQ3NMNhjEQw\",\"lastJoinedTimeMs\":1798279501864},\"expires\":1798279801864}}"
         },
         {
           "name": "loglevel",
           "value": "WARN"
         },
         {
-          "name": "currentStreak",
-          "value": "1"
+          "name": "connectId",
+          "value": "{\"puid\":\"e05b90db014c9d9067fcb4cc76f9120f3339eb66408d05a46ee103ef8526b9b3\",\"vmuid\":\"3uC12IdqTQ7nBkAgoTP8O2ijeUSSWKKjb4wfHQMM6NqF5wdcs5faJvMvJ4QJmpiU98FTbtCmn4NrRCsOt7xqZw\",\"connectid\":\"3uC12IdqTQ7nBkAgoTP8O2ijeUSSWKKjb4wfHQMM6NqF5wdcs5faJvMvJ4QJmpiU98FTbtCmn4NrRCsOt7xqZw\",\"connectId\":\"3uC12IdqTQ7nBkAgoTP8O2ijeUSSWKKjb4wfHQMM6NqF5wdcs5faJvMvJ4QJmpiU98FTbtCmn4NrRCsOt7xqZw\",\"ttl\":86400000,\"lastSynced\":1798279501749,\"lastUsed\":1798279501749}"
         },
         {
-          "name": "PageOS_Kinesis",
-          "value": "[]"
+          "name": "ht-pa-v1-a",
+          "value": "[{\"id\":\"422\",\"visits\":1},{\"id\":\"446\",\"visits\":1},{\"id\":\"736\",\"visits\":1},{\"id\":\"733\",\"visits\":1},{\"id\":\"746\",\"visits\":1},{\"id\":\"738\",\"visits\":1},{\"id\":\"445\",\"visits\":1}]"
         },
         {
-          "name": "guesses",
-          "value": "[{\"name\":\"Queen\",\"listener_rank\":66,\"image_uri\":\"https://i.scdn.co/image/b040846ceba13c3e9c125d68389491094e7f2982\",\"genre\":\"Rock\",\"debut_album_year\":1973,\"country\":\"gb\",\"group_size\":4,\"gender\":\"Male\"},{\"name\":\"Led Zeppelin\",\"listener_rank\":327,\"image_uri\":\"https://i.scdn.co/image/207803ce008388d3427a685254f9de6a8f61dc2e\",\"genre\":\"Rock\",\"debut_album_year\":1969,\"country\":\"gb\",\"group_size\":4,\"gender\":\"Male\"}]"
-        },
-        {
-          "name": "carbon_ccuid",
-          "value": "af12c87b-c65d-499f-ac59-e61fc1b758fe"
-        },
-        {
-          "name": "auHadronId",
-          "value": "060ixszo2j2g59b9997989a9a9d98666666uoes6swsqy6g6662646e6e6k640000"
-        },
-        {
-          "name": "_GESPSK-yahoo.com",
-          "value": "[\"yahoo.com\",null,1798376416862,null,null,null,null,null,null,[111]]"
-        },
-        {
-          "name": "auHaloId",
-          "value": "060ixszo2j2g59b9997989a9a9d98666666uoes6swsqy6g6662646e6e6k640000"
-        },
-        {
-          "name": "au/1d",
-          "value": "{\"v\":\"AU1D-0100-001798376418-JUJZFMIN-P5VA\",\"e\":0}"
-        },
-        {
-          "name": "pw_uuid_segment_ids",
-          "value": "[]"
-        },
-        {
-          "name": "gameOver",
-          "value": "true"
-        },
-        {
-          "name": "puzzleProgress",
-          "value": "{\"2026-12-27\":{\"won\":true,\"guessCount\":2,\"guesses\":[\"Queen\",\"Led Zeppelin\"],\"artistName\":\"Led Zeppelin\",\"mode\":\"daily\",\"genre\":\"Rock\"}}"
-        },
-        {
-          "name": "spotle_visitor_id",
-          "value": "ab50e2d0-a2ef-422e-8e8b-0517e039040c"
-        },
-        {
-          "name": "panoramaId_expiry",
-          "value": "1798462816804"
-        },
-        {
-          "name": "maxStreak",
-          "value": "1"
-        },
-        {
-          "name": "panoramaIdType",
-          "value": "panoDevice"
-        },
-        {
-          "name": "panoramaId",
-          "value": "120df16070925d4ffef5db8f1e97a9fb927a03cab054adc781e1fb67a7b80995"
-        },
-        {
-          "name": "pw_lotame_cookie_exp",
-          "value": "1800968416437"
-        },
-        {
-          "name": "id5id_cached_consent_data",
-          "value": "3631746789648147"
-        },
-        {
-          "name": "solveList",
-          "value": "[2]"
-        },
-        {
-          "name": "_pubcid_exp",
-          "value": "Mon, 27 Dec 2027 13:00:16 GMT"
-        },
-        {
-          "name": "id5id_v2_signature",
-          "value": "{\"data\":{\"signature\":\"ID5_AnVG0FDhv6mFddKCgJfIAWeRiH7aak62fGd0p5bePtn3U4Vav0eqWIhKAYj4I-VJFJoJi_9ZaOvKj3FLTH5ZqlUpE_G_QyQRHnKcy6aZimhz4d3c2RvcKdD1mIkPr5JfnjAKFztewumkrkgr3JlCizbxyqpCY02bITu6MYyZnJObKBBLozM\"},\"expireAt\":1799672418010}"
-        },
-        {
-          "name": "OPTABLE_SITE_dQBzAC4AZQBkAGcAZQAuAG8AcAB0AGEAYgBsAGUALgBjAG8ALwBwAGwAYQB5AHcAaQByAGUA",
+          "name": "_cids",
           "value": "{}"
         },
         {
-          "name": "au/last_seen_pixels",
-          "value": "{\"v\":{\"apn\":1798376418,\"openx\":1798376418,\"pub\":1798376418,\"rub\":1798376418,\"ttd\":1798376418,\"tapad\":1798376418,\"adx\":1798376418,\"amo\":1798376418,\"son\":1798376418,\"impr\":1798376418},\"e\":0}"
+          "name": "carbon_ccuid",
+          "value": "e85e62e5-2355-45e5-8430-a6cbf62237d5"
         },
         {
-          "name": "PageOS_Session",
-          "value": "{\"UUID\":\"session_56ca201e-9ea6-4664-90af-4151c52f9251_1798376416248\",\"firstVisit\":1798376416248,\"ct\":1798376416248,\"pageNumber\":1,\"lastVisit\":1798376416248,\"utmParams\":null,\"cookieSyncUUID\":\"user_1838f6bb-f3bb-461d-b856-c14727d4a3a3_1798376416397\"}"
+          "name": "_li_duid",
+          "value": "babc6e849445--01marwz57q26d670n40bp9hyhm"
         },
         {
-          "name": "aps:bd056b42-51db-43ce-9a8e-3b11319b5d1f:deviceSignal/sua",
-          "value": "{\"architecture\":\"x86\",\"bitness\":\"64\",\"mobile\":0,\"model\":\"\",\"source\":2,\"platform\":{\"brand\":\"Windows\",\"version\":[\"10\",\"0\"]},\"browsers\":[{\"brand\":\"HeadlessChrome\",\"version\":[\"161\",\"0\",\"8219\",\"4\"]},{\"brand\":\"Chromium\",\"version\":[\"161\",\"0\",\"8219\",\"4\"]},{\"brand\":\"Not;A=Brand\",\"version\":[\"24\",\"0\",\"0\",\"0\"]}]}"
+          "name": "auHadronId",
+          "value": "060ixszo2j2g5999a99999a98989b9e6666uoes6swsqy666e66666e64646g6m00"
         },
         {
-          "name": "OPTABLE_TARGETING_dQBzAC4AZQBkAGcAZQAuAG8AcAB0AGEAYgBsAGUALgBjAG8ALwBwAGwAYQB5AHcAaQByAGUA:ts",
-          "value": "1798376416770"
+          "name": "auHaloId",
+          "value": "060ixszo2j2g5999a99999a98989b9e6666uoes6swsqy666e66666e64646g6m00"
         },
         {
-          "name": "au/tid",
-          "value": "{\"v\":\"5f22e82d7c40e5ea4cc3781f109516fc\",\"e\":1798380017812}"
-        },
-        {
-          "name": "id5id_v2_5652460284703614",
-          "value": "{\"data\":{\"response\":{\"signature\":\"ID5_AnVG0FDhv6mFddKCgJfIAWeRiH7aak62fGd0p5bePtn3U4Vav0eqWIhKAYj4I-VJFJoJi_9ZaOvKj3FLTH5ZqlUpE_G_QyQRHnKcy6aZimhz4d3c2RvcKdD1mIkPr5JfnjAKFztewumkrkgr3JlCizbxyqpCY02bITu6MYyZnJObKBBLozM\",\"created_at\":\"2026-12-27T13:00:17.702Z\",\"id5_consent\":true,\"original_uid\":\"ID5*K3Oz0KXhLf31JTSwcPWMGsHNmmLfjo3e5TRq0vcwDdn__2sxC-FaAAEBCmsxC-EADbFbFJuFa5A5SezsTajYhA\",\"universal_uid\":\"ID5*jOt4WttDOKMu_av0wcqmWwO_fUiEd1CVyAVIViqQwFX__2sxC-FaAAEBCmsxC-EADbHdDSk3AaaV4u5vMWSECw\",\"link_type\":2,\"cascade_needed\":true,\"privacy\":{\"jurisdiction\":\"other\",\"id5_consent\":true},\"ext\":{\"linkType\":2,\"pba\":\"AKsrTE4mgPnxaC57nHCn+tkdXzydgxzPaAdu21S7cArnl4odXpnd7Lcl5dhsDeEJpQzu6YK1+eQ9Oi1B3K7+QA==\"},\"cache_control\":{\"max_age_sec\":7200},\"ids\":{\"id5id\":{\"eid\":{\"source\":\"id5-sync.com\",\"uids\":[{\"id\":\"ID5*jOt4WttDOKMu_av0wcqmWwO_fUiEd1CVyAVIViqQwFX__2sxC-FaAAEBCmsxC-EADbHdDSk3AaaV4u5vMWSECw\",\"atype\":1,\"ext\":{\"linkType\":2,\"pba\":\"AKsrTE4mgPnxaC57nHCn+tkdXzydgxzPaAdu21S7cArnl4odXpnd7Lcl5dhsDeEJpQzu6YK1+eQ9Oi1B3K7+QA==\"}}]}}},\"tags\":{\"id\":\"y\"}},\"responseTimestamp\":1798376418007,\"consents\":{\"gdpr\":false}},\"expireAt\":1799672418011}"
-        },
-        {
-          "name": "id5id_extensions",
-          "value": "{\"data\":{\"lbCDN\":\"%%LB_CDN%%\",\"lb\":\"xMA/hVkpFlt2uWzIXlVZkg==\",\"ttl\":28800,\"bounce\":{\"setCookie\":true},\"lbs\":\"w6HBQhu7VtGB7WHcQSKv+OroVAfkadNCNpTLPByrmmk=\",\"usedApiBase\":\"\"},\"expireAt\":1798405217816}"
-        },
-        {
-          "name": "id5id_privacy",
-          "value": "{\"jurisdiction\":\"other\",\"id5_consent\":true}"
-        },
-        {
-          "name": "_pubcid",
-          "value": "437f69c6-9101-4017-89a3-264b7740cba9"
-        },
-        {
-          "name": "auEids",
-          "value": "{\"eids\":[{\"source\":\"audigent.com\",\"inserter\":\"audigent.com\",\"matcher\":\"audigent.com\",\"mm\":4,\"uids\":[{\"id\":\"060ixszo2j2g59b9997989a9a9d98666666uoes6swsqy6g6662646e6e6k640000\",\"atype\":1}]}]}"
-        },
-        {
-          "name": "aps:bd056b42-51db-43ce-9a8e-3b11319b5d1f:idVendors/enabled",
+          "name": "aps:70247b00-ff8f-4016-b3ab-8344daf96e09:idVendors/enabled",
           "value": "[\"liveintent\",\"merkle\",\"intimateMerger\",\"pair\",\"amx\",\"33across\",\"fTrack\",\"publink\",\"anonymised\",\"quantcast\",\"idPlus\",\"unifiedid\",\"fabrick\",\"uid\",\"criteo\",\"yahoo\",\"liveRamp\",\"id5\",\"firstid\",\"pubcommon\",\"audigent\",\"lightPublisherAudiences\",\"rtisLiveRamp\",\"lotame\"]"
         },
         {
-          "name": "_GESPSK-openx",
-          "value": "[\"openx\",null,1798376416759,null,null,null,null,null,null,[111]]"
+          "name": "vms--logger-settings",
+          "value": "{\"storedValue\":{\"logToConsole\":false},\"createdAt\":1798279500660,\"expiresIn\":-1}"
         },
         {
-          "name": "completedDates",
-          "value": "[\"12/27/2026\"]"
+          "name": "vms--bot_detector-FMS",
+          "value": "{\"storedValue\":{\"flagged\":false},\"createdAt\":1798279500957,\"expiresIn\":86400000}"
         },
         {
-          "name": "PageOS_Environment",
-          "value": "{\"vendor\":\"Google Inc. (Google)\",\"renderer\":\"ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)\"}"
+          "name": "vms--u",
+          "value": "{\"storedValue\":\"1a7f1f16-5282-496d-aff6-75570bfda228\",\"createdAt\":1798279501387,\"expiresIn\":-1}"
         },
         {
-          "name": "id5id_privacy_exp",
-          "value": "Tue, 26 Jan 2027 13:00:18 GMT"
+          "name": "__atmtd_analyticsSession",
+          "value": "{\"id\":\"d5465215-09fe-4bb1-a105-196c6274b207\",\"timestamp\":1798279501,\"expiresIn\":1800,\"pageViewCount\":1,\"initLayout\":\"\"}"
         },
         {
-          "name": "id5id_cached_consent_data_exp",
-          "value": "Tue, 26 Jan 2027 13:00:17 GMT"
+          "name": "ht-pa-v1-av",
+          "value": "[{\"ts\":1798279501,\"url\":\"/daily\",\"audiences\":[\"445\",\"422\",\"446\",\"736\",\"733\",\"746\",\"738\"]}]"
         },
         {
-          "name": "OPTABLE_RESOLVED:ts",
-          "value": "1798376416770"
+          "name": "au/1d",
+          "value": "{\"v\":\"AU1D-0100-001798279501-W6HNQ5C9-EUAW\",\"e\":0}"
         },
         {
-          "name": "_cc_id_update_ts",
-          "value": "1798376416858"
+          "name": "rtbhouse-esp",
+          "value": "e1d502d8-8577-4f0c-9a43-bc2c66ec20c2"
         },
         {
-          "name": "OPTABLE_RESOLVED",
-          "value": "{\"ortb2\":{\"user\":{\"data\":[{\"id\":\"optable.co\"}],\"eids\":[]}},\"refs\":{}}"
+          "name": "_li_ss",
+          "value": "CgA"
+        },
+        {
+          "name": "summary",
+          "value": "{\"p\":1,\"s\":4,\"sk\":1,\"b\":1,\"l\":1801,\"dst\":[0,0,0,0,0,1,0]}"
+        },
+        {
+          "name": "vms--vm-abd",
+          "value": "{\"storedValue\":false,\"createdAt\":1798279500820,\"expiresIn\":3600000}"
+        },
+        {
+          "name": "hb_insticator_uid",
+          "value": "90599ee7-d01f-4ee3-aade-b692ae3d05cb"
+        },
+        {
+          "name": "_pubcid_exp",
+          "value": "Sun, 26 Dec 2027 10:05:00 GMT"
+        },
+        {
+          "name": "vms--reload-manager-enabled",
+          "value": "{\"storedValue\":true,\"createdAt\":1798279500670,\"expiresIn\":-1}"
+        },
+        {
+          "name": "au/last_seen_pixels",
+          "value": "{\"v\":{\"apn\":1798279501,\"openx\":1798279501,\"pub\":1798279501,\"rub\":1798279501,\"ttd\":1798279501,\"tapad\":1798279501,\"adx\":1798279501,\"amo\":1798279501,\"son\":1798279501,\"impr\":1798279501},\"e\":0}"
+        },
+        {
+          "name": "__mileSession",
+          "value": "eyJ2YWx1ZSI6eyJpZCI6IjkzZjIxMDJmLTRiY2MtNDQ2ZC1iYjYwLTg4ZjBlNjNlY2NjOSIsInN0YXJ0ZWRBdCI6MTc5ODI3OTUwMTA1NiwiZXh0Ijp7InBhZ2VWaWV3Q291bnQiOjAsInNlZWQiOjc5fX19"
+        },
+        {
+          "name": "au/tid",
+          "value": "{\"v\":\"20159de0c4f3ac923a1dabee33c65b69\",\"e\":1798283100919}"
+        },
+        {
+          "name": "au/seg",
+          "value": "{\"v\":{\"segments\":[],\"cacheable\":true},\"e\":1798301101080}"
+        },
+        {
+          "name": "pbjs-unifiedid_cst",
+          "value": "wHKbvQ=="
+        },
+        {
+          "name": "statcheck",
+          "value": "1798279500828"
+        },
+        {
+          "name": "__tamLIResolveResult_exp",
+          "value": "Sun, 27 Dec 2026 10:05:01 GMT"
+        },
+        {
+          "name": "_lc2_fpi",
+          "value": "babc6e849445--01marwz57q26d670n40bp9hyhm"
+        },
+        {
+          "name": "ht-pa-v1-s",
+          "value": "\"6188b77c-defc-4d35-aad5-3615e3d380b8\""
+        },
+        {
+          "name": "aps:70247b00-ff8f-4016-b3ab-8344daf96e09:deviceSignal/sua",
+          "value": "{\"architecture\":\"x86\",\"bitness\":\"64\",\"mobile\":0,\"model\":\"\",\"source\":2,\"platform\":{\"brand\":\"Windows\",\"version\":[\"10\",\"0\"]},\"browsers\":[{\"brand\":\"HeadlessChrome\",\"version\":[\"161\",\"0\",\"8219\",\"4\"]},{\"brand\":\"Chromium\",\"version\":[\"161\",\"0\",\"8219\",\"4\"]},{\"brand\":\"Not;A=Brand\",\"version\":[\"24\",\"0\",\"0\",\"0\"]}]}"
+        },
+        {
+          "name": "wffl_2026-12-22-adventMessageSeenAt",
+          "value": "2026-12-27"
+        },
+        {
+          "name": "_pubcid",
+          "value": "b85ee363-c4a2-46af-8ed9-fbe66e6417fc"
+        },
+        {
+          "name": "__tamLIResolveResult_cst",
+          "value": "wHKbvQ=="
+        },
+        {
+          "name": "auEids",
+          "value": "{\"eids\":[{\"source\":\"audigent.com\",\"inserter\":\"audigent.com\",\"matcher\":\"audigent.com\",\"mm\":4,\"uids\":[{\"id\":\"060ixszo2j2g5999a99999a98989b9e6666uoes6swsqy666e66666e64646g6m00\",\"atype\":1}]}]}"
+        },
+        {
+          "name": "aresults",
+          "value": "[{\"i\":1801,\"s\":4}]"
+        },
+        {
+          "name": "__atmtd_userID",
+          "value": "{\"id\":\"2ebb570e-56c2-4b6b-99bb-292f068d11cc\",\"timestamp\":1798279501,\"expiresIn\":31536000}"
+        },
+        {
+          "name": "pbjs-unifiedid_exp",
+          "value": "Sun, 26 Dec 2027 10:05:01 GMT"
+        },
+        {
+          "name": "_lc2_fpi_meta",
+          "value": "{\"w\":1798279501047}"
         },
         {
           "name": "_GESPSK-rtbhouse",
-          "value": "[\"rtbhouse\",null,1798376416950,null,null,null,null,null,null,[106]]"
+          "value": "[\"rtbhouse\",\"qA7UogiSip6u59+tcKClS1NJC8pEE5ZP88Wm14pEgFr6WrB55PG4BULN3NUhFMEDqRqUs2Fs+2R0KosML89VedMGS1p4nUv6pX1TSa1oqjRtfJSlmAfGqttlssFHtS+syaWWGQbTX2Dz+scuO2WD6vJunu2hBP9tQmQtwZ5FpXE=\",1798279502770]"
+        },
+        {
+          "name": "pbjs-unifiedid",
+          "value": "%7B%22TDID%22%3A%2214264585-8b2b-49e6-b0d5-b294d35334d6%22%2C%22TDID_LOOKUP%22%3A%22TRUE%22%2C%22TDID_CREATED_AT%22%3A%222026-11-27T12%3A59%3A41%22%7D"
+        },
+        {
+          "name": "au/consent_gpp",
+          "value": "{\"v\":\"DBABL~BVQqAAAAAg\",\"e\":1798365900917}"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.google.com",
+      "localStorage": [
+        {
+          "name": "rc::h",
+          "value": "1798376382887"
         }
       ]
     }
